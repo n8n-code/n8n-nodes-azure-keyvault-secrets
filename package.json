@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-azure-keyvault-secrets",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Azure management API provides RESTful web services for Azure Key Vault interaction.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-azure-keyvault-secrets",
